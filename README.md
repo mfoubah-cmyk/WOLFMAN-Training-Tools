@@ -1,3 +1,5 @@
+<img src="banner.png" alt="WOLFMAN Training Tools" width="100%">
+
 <div align="center">
 
 # 🐺 WOLFMAN TRAINING TOOLS
