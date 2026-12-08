@@ -20,6 +20,11 @@
 
 **FREE COMMUNITY PROJECT | OFFLINE TRAINING ONLY**
 
+[![User Guide](https://img.shields.io/badge/Read-User_Guide-D4AF37?style=for-the-badge)](WOLFMAN_Training_Tools_User_Guide_V1.0.1.pdf)
+[![Support](https://img.shields.io/badge/Support-Ko--fi-D4AF37?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/wolfmantrainingtools)
+
+[Features](#features) • [Screenshots](#gameplay-screenshots) • [Download](#download) • [Installation](#installation) • [User Guide](#official-user-guide)
+
 </div>
 
 ## About the Project
@@ -120,9 +125,9 @@ Video coming on launch day.
 
 ---
 
-<h2>Gameplay Screenshots</h2>
+## Gameplay Screenshots
 
-<p>Explore the advanced features of WOLFMAN Training Tools through real gameplay captures.</p>
+Explore the advanced features of WOLFMAN Training Tools through real gameplay captures.
 
 <table>
   <tr>
@@ -227,7 +232,7 @@ Compatibility with future game updates is not guaranteed.
 5. Enter Offline Training Mode.
 6. Open WOLFMAN Training Tools using F2.
 
-Always read the included documentation before installation.
+Always read the illustrated user guide before installation.
 
 ## Keyboard Shortcuts
 
@@ -237,22 +242,45 @@ Always read the included documentation before installation.
 | F2 | Open / Close Main Menu |
 | F3 | Reset Frame Meter |
 
+---
+
 ## Official User Guide
 
-A complete illustrated player guide is included with the project.
+A complete illustrated 19-page player guide is available for WOLFMAN Training Tools.
 
-The guide covers:
+Whether you are discovering frame data or practicing advanced competitive setups, this guide will help you understand and use the available training tools.
 
-- Installation and configuration
+### Inside the Guide
+
+- Installation and uninstallation
+- Keyboard shortcuts and menu navigation
 - Frame Meter and color explanations
-- Advanced training analyzers
+- Frame Advantage and Gap Detection
+- Knockdown Advantage
 - Hitbox visualization
+- Safe Jump Analyzer
+- Meaty Analyzer
+- Movement Analyzer
 - Save State / Load State
-- Practical training examples
+- Dummy Recording Playback
+- Training Libraries
 - Interface customization
+- Practical training examples
 - Troubleshooting and known limitations
 
-The PDF will be available alongside the official download.
+<div align="center">
+
+### WOLFMAN TRAINING TOOLS — PLAYER GUIDE
+
+**19 illustrated pages | English | PDF**
+
+[![Download User Guide](https://img.shields.io/badge/Download-User_Guide_PDF-D4AF37?style=for-the-badge)](WOLFMAN_Training_Tools_User_Guide_V1.0.1.pdf)
+
+**Learn the tools. Master your training.**
+
+</div>
+
+The current guide was prepared during private beta testing. Some version labels will be updated for the public release.
 
 ---
 
