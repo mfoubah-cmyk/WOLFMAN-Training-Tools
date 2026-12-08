@@ -1,6 +1,6 @@
-<img src="banner.png" alt="WOLFMAN Training Tools" width="100%">
-
 <div align="center">
+
+<img src="banner.png" alt="WOLFMAN Training Tools" width="100%">
 
 # 🐺 WOLFMAN TRAINING TOOLS
 
@@ -118,15 +118,86 @@ Video coming on launch day.
 - French Language
 - Moroccan Darija Language
 
-## Screenshots
+---
 
-Official screenshots will be added to this repository.
+<h2>Gameplay Screenshots</h2>
+
+<p>Explore the advanced features of WOLFMAN Training Tools through real gameplay captures.</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>FRAME METER & FRAME ADVANTAGE</b>
+      <br>
+      <img src="frame_meter.jpg" alt="Frame Meter" width="100%">
+      <br>
+      Analyze attack timing and frame advantage.
+    </td>
+    <td align="center" width="50%">
+      <b>GAP DETECTION</b>
+      <br>
+      <img src="gap_detection.jpg" alt="Gap Detection" width="100%">
+      <br>
+      Identify openings in pressure sequences.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>HITBOX VIEWER</b>
+      <br>
+      <img src="hitbox_viewer.jpg" alt="Hitbox Viewer" width="100%">
+      <br>
+      Visualize attack ranges and collision boxes.
+    </td>
+    <td align="center" width="50%">
+      <b>SAFE JUMP ANALYZER</b>
+      <br>
+      <img src="safe_jump.jpg" alt="Safe Jump Analyzer" width="100%">
+      <br>
+      Analyze jump-in timing and reversal safety.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>MEATY ANALYZER</b>
+      <br>
+      <img src="meaty_analyzer.jpg" alt="Meaty Analyzer" width="100%">
+      <br>
+      Improve your wake-up attack timing.
+    </td>
+    <td align="center" width="50%">
+      <b>SAVE STATE / LOAD STATE</b>
+      <br>
+      <img src="save_state.jpg" alt="Save State" width="100%">
+      <br>
+      Save, restore and repeat training situations.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>MOVEMENT ANALYZER</b>
+      <br>
+      <img src="movement_analyzer.jpg" alt="Movement Analyzer" width="100%">
+      <br>
+      Analyze hops, jumps and landing timing.
+    </td>
+    <td align="center" width="50%">
+      <b>CUSTOMIZABLE INTERFACE</b>
+      <br>
+      <img src="interface.jpg" alt="WOLFMAN Interface" width="100%">
+      <br>
+      Customize your training experience.
+    </td>
+  </tr>
+</table>
+
+---
 
 ## Download
 
 ### WOLFMAN Training Tools V1.0.1
 
-First Official Release.
+**First Official Release**
 
 - Free to download
 - No subscription required
@@ -170,9 +241,20 @@ Always read the included documentation before installation.
 
 A complete illustrated player guide is included with the project.
 
-The guide covers installation, configuration, frame analysis, advanced training tools, practical examples, troubleshooting and known limitations.
+The guide covers:
+
+- Installation and configuration
+- Frame Meter and color explanations
+- Advanced training analyzers
+- Hitbox visualization
+- Save State / Load State
+- Practical training examples
+- Interface customization
+- Troubleshooting and known limitations
 
 The PDF will be available alongside the official download.
+
+---
 
 ## Support the Project
 
@@ -217,7 +299,7 @@ Frame measurements are based on observed game samples and should not be treated 
 
 ## Credits and Acknowledgements
 
-Created by WOLFMAN.
+Created by **WOLFMAN**.
 
 Special thanks to the fighting game community, KOF players, testers and third-party developers whose work contributed to this project.
 
@@ -239,7 +321,7 @@ Do not use this tool in online matches or competitive tournament environments.
 
 <div align="center">
 
-# WOLFMAN TRAINING TOOLS
+# 🐺 WOLFMAN TRAINING TOOLS
 
 ### KEEP THE FIGHTING SPIRIT ALIVE
 
@@ -250,5 +332,7 @@ Do not use this tool in online matches or competitive tournament environments.
 Made with passion for the FGC.
 
 🇲🇦
+
+[![Ko-fi](https://img.shields.io/badge/Support_the_Project-D4AF37?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/wolfmantrainingtools)
 
 </div>
