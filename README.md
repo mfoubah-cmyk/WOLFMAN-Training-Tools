@@ -1,31 +1,21 @@
 <div align="center">
-
 <img src="banner.png" alt="WOLFMAN Training Tools" width="100%">
 
-# 🐺 WOLFMAN TRAINING TOOLS
-
-### TRAINING. EVOLVED.
-
-**Advanced Training Mod for THE KING OF FIGHTERS XV**
-
-*Built by a competitive player, for competitive players.*
-
-![Version](https://img.shields.io/badge/Version-1.0.1-D4AF37?style=for-the-badge)
-![KOF XV](https://img.shields.io/badge/KOF_XV-2.52-D4AF37?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Windows-222222?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Official_Release-D4AF37?style=for-the-badge)
-![Price](https://img.shields.io/badge/Price-FREE-success?style=for-the-badge)
-
----
-
-**FREE COMMUNITY PROJECT | OFFLINE TRAINING ONLY**
-
-[![Download](https://img.shields.io/badge/Download-V1.0.1-D4AF37?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.1/WOLFMAN_Training_Tools_V1.0.1.zip)
-[![User Guide](https://img.shields.io/badge/Read-User_Guide-D4AF37?style=for-the-badge)](WOLFMAN_Training_Tools_User_Guide_V1.0.1.pdf)
-[![Support](https://img.shields.io/badge/Support-Ko--fi-D4AF37?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/wolfmantrainingtools)
-
-[Features](#features) • [Screenshots](#gameplay-screenshots) • [Download](#download) • [Installation](#installation) • [User Guide](#official-user-guide)
-
+<h1>🐺 WOLFMAN TRAINING TOOLS</h1>
+<h3>TRAINING. EVOLVED.</h3>
+<p><strong>Advanced Training Mod for THE KING OF FIGHTERS XV</strong></p>
+<p><em>Built by a competitive player, for competitive players.</em></p>
+<p><img src="https://img.shields.io/badge/Version-1.0.2-D4AF37?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/badge/KOF_XV-2.52-D4AF37?style=for-the-badge" alt="KOF XV" />
+<img src="https://img.shields.io/badge/Platform-Windows-222222?style=for-the-badge" alt="Platform" />
+<img src="https://img.shields.io/badge/Status-Official_Release-D4AF37?style=for-the-badge" alt="Status" />
+<img src="https://img.shields.io/badge/Price-FREE-success?style=for-the-badge" alt="Price" /></p>
+<hr />
+<p><strong>FREE COMMUNITY PROJECT | OFFLINE TRAINING ONLY</strong></p>
+<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2.zip"><img src="https://img.shields.io/badge/Download-V1.0.2-D4AF37?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download" /></a>
+<a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf"><img src="https://img.shields.io/badge/Read-V1.0.2_Visual_Guide-D4AF37?style=for-the-badge" alt="Visual Guide" /></a>
+<a href="https://ko-fi.com/wolfmantrainingtools"><img src="https://img.shields.io/badge/Support-Ko--fi-D4AF37?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support" /></a></p>
+<p><a href="#whats-new-in-v102">What's New</a> • <a href="#features">Features</a> • <a href="#gameplay-screenshots">Screenshots</a> • <a href="#download">Download</a> • <a href="#installation">Installation</a> • <a href="#official-user-guide">User Guide</a></p>
 </div>
 
 ## About the Project
@@ -46,11 +36,56 @@ Follow the developer on X for gameplay showcases, announcements and future updat
 
 [![Follow on X](https://img.shields.io/badge/Follow-%40FGC__WOLFMAN-222222?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FGC_WOLFMAN)
 
+## What's New in V1.0.2
+
+This major update brings extensive frame data corrections, new training options, improved Save State stability and a targeted performance optimization. All existing training features are preserved.
+
+### New Training Features
+
+- Random Load State from a configurable pool of occupied slots.
+- Blind Training Mode hides the identity of the loaded slot.
+- Optional immediate repeat prevention when two or more slots are eligible.
+- Expanded vertical Frame Meter positioning range.
+- Shift+F1 master enable/disable control; F1 hides visual elements only.
+
+### Frame Data Accuracy
+
+- Corrected airborne frame advantage and projectile startup calculations.
+- Improved projectile active frames, hitstop and frame advantage analysis.
+- Improved Super, MAX Super, Climax and Super Freeze handling.
+- Improved multi-phase attacks and active frame detection.
+- Corrected Knockdown Advantage and Frame Kill calculations.
+- Improved Standing CD, Shatter Strike and other knockdown detection.
+- Corrected Rock's Rising Tackle Break startup and total frame calculations.
+- Corrected reversal-roll advantage to measure the end of normal blockstun rather than the end of the roll.
+
+### Save State Stability
+
+- Fixed reported crashes when deleting slots or clearing all slots.
+- Restored Save/Load functionality after returning to Training Mode.
+- Improved snapshot memory management and slot reuse.
+- Improved cleanup of lingering visual effects after Load State.
+
+### Performance Optimization
+
+Optimized offline Training detection by removing repeated full object-list scans during steady-state Training, while retaining offline-only safety checks.
+
+| Measured result | Before | After |
+|---|---:|---:|
+| Periodic 500 ms stutters | 111 | 0 |
+| P99 frame time (idle Training) | 32.1 ms | 17.9 ms |
+
+The periodic spikes were eliminated in the developer's idle and active gameplay captures. A previously affected beta tester also reported smooth gameplay with the optimized build. These are measured results on tested configurations, not a guarantee of identical performance on every PC. The external overlay remains unchanged in this release.
+
+[Read the full V1.0.2 release notes](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/tag/v1.0.2) • [Download the illustrated V1.0.2 visual guide](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf)
+
+---
+
 ## Features
 
 ### Real-Time Frame Meter
 
-- Startup, Active and Recovery Frames
+- Startup, Active, Recovery and Total Frames
 - Real-Time Frame Advantage
 - Positive and Negative Advantage Indicators
 - Hitstun Visualization
@@ -64,7 +99,7 @@ Follow the developer on X for gameplay showcases, announcements and future updat
 
 - Gap Detection
 - Frame Trap Analysis
-- Knockdown Advantage
+- Knockdown Advantage and Frame Kill Analysis
 - Throw and Command Grab Analysis
 
 ### Hitbox Viewer
@@ -87,9 +122,7 @@ Follow the developer on X for gameplay showcases, announcements and future updat
 
 ### Meaty Analyzer
 
-- Perfect Meaty Detection
-- Early Meaty Detection
-- Late Meaty Detection
+- Meaty Timing Indicators (experimental; not a guarantee of maximum possible advantage)
 - Wake-Up Attack Timing Analysis
 
 ### Movement Analyzer
@@ -115,6 +148,14 @@ Follow the developer on X for gameplay showcases, announcements and future updat
 - Customizable keyboard shortcuts
 - Visual and audio notifications
 
+### Random Load & Blind Training
+
+- Randomly load selected occupied save slots
+- Optional immediate repeat prevention
+- Hide the selected slot identity for reaction drills
+- Practice mix-ups, wake-up situations and defensive reactions
+- Configurable Random Load shortcut (F10 by default, if available)
+
 ### Training Libraries
 
 - Combo Library
@@ -126,7 +167,9 @@ Follow the developer on X for gameplay showcases, announcements and future updat
 
 - Premium Black & Gold Interface
 - Adjustable Frame Meter Size
-- Adjustable Position and Opacity
+- Adjustable Position and Opacity, with expanded vertical positioning
+- F1 visual visibility control
+- Shift+F1 master runtime control
 - Customizable Colors
 - Individual Feature Controls
 - English Language
@@ -210,9 +253,9 @@ Explore the advanced features of WOLFMAN Training Tools through real gameplay ca
 
 ## Download
 
-### WOLFMAN Training Tools V1.0.1
+### WOLFMAN Training Tools V1.0.2
 
-**First Official Release**
+**Latest Official Release**
 
 - Free to download
 - No subscription required
@@ -223,12 +266,15 @@ Explore the advanced features of WOLFMAN Training Tools through real gameplay ca
 - SHA-256 package integrity verification
 
 <div align="center">
-
-[![Download WOLFMAN Training Tools](https://img.shields.io/badge/DOWNLOAD-WOLFMAN_TRAINING_TOOLS_V1.0.1-D4AF37?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.1/WOLFMAN_Training_Tools_V1.0.1.zip)
-
-[Release Notes](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/tag/v1.0.1) • [SHA-256 Checksum](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.1/SHA256.txt)
-
+<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-WOLFMAN_TRAINING_TOOLS_V1.0.2-D4AF37?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download WOLFMAN Training Tools" /></a></p>
+<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/tag/v1.0.2">Release Notes</a> • <a href="https://gamebanana.com/tools/25350">GameBanana</a> • <a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf">Visual Guide (PDF)</a></p>
 </div>
+
+**Official ZIP SHA-256:**
+
+```text
+FFB1C4EE77CCACDD77A9832CDD413ACBA053384D685548FAE22337642E606209
+```
 
 > Download the official ZIP from the release assets. Do not download the automatically generated Source code archives as a substitute for the installer package.
 
@@ -258,7 +304,7 @@ Compatibility with future game updates is not guaranteed.
 5. Follow the installer instructions.
 6. Launch THE KING OF FIGHTERS XV.
 7. Enter Offline Training Mode and start a training session.
-8. Press F1 to activate the Frame Meter and F2 to open the main menu.
+8. Press F1 to show the visuals and F2 to open the main menu.
 
 The installer verifies package integrity and automatically searches for your Steam game installation.
 
@@ -266,7 +312,7 @@ Existing files replaced by the installer are backed up.
 
 No Visual Studio, CMake or programming knowledge is required.
 
-Always read the illustrated user guide before installation.
+Read the installation instructions included in the V1.0.2 package before installing or upgrading. Keep your backups.
 
 ### Uninstallation
 
@@ -280,7 +326,8 @@ The uninstaller removes the training tools and preserves supported user data and
 
 | Key | Function |
 |---|---|
-| F1 | Toggle Frame Meter |
+| F1 | Show / Hide Visuals |
+| Shift+F1 | Enable / Disable Tools (offline safety checks remain active) |
 | F2 | Open / Close Main Menu |
 | F3 | Reset Frame Meter |
 | F4 | Start Diagnostic Trace |
@@ -289,63 +336,33 @@ The uninstaller removes the training tools and preserves supported user data and
 | F7 | Quick Load State |
 | F8 | Previous Save Slot |
 | F9 | Next Save Slot |
+| F10 | Random Load (default, if available) |
 
-Save State shortcuts can be customized through the menu.
+Save State and Random Load shortcuts can be customized through the menu. F4/F5 are diagnostic shortcuts for troubleshooting; use them only when needed.
 
 ---
 
 ## Official User Guide
 
-A complete illustrated 19-page player guide is available for WOLFMAN Training Tools.
+Two illustrated PDF documents are available in English.
 
-Whether you are discovering frame data or practicing advanced competitive setups, this guide will help you understand and use the available training tools.
+### V1.0.2 Official Release Visual Guide
 
-### Inside the Guide
-
-- Installation and uninstallation
-- Keyboard shortcuts and menu navigation
-- Frame Meter and color explanations
-- Frame Advantage and Gap Detection
-- Knockdown Advantage
-- Hitbox visualization
-- Safe Jump Analyzer
-- Meaty Analyzer
-- Movement Analyzer
-- Save State / Load State
-- Dummy Recording Playback
-- Training Libraries
-- Interface customization
-- Practical training examples
-- Troubleshooting and known limitations
+The new 18-page guide covers the cumulative corrections, Random Load and Blind Training, before-and-after comparisons, Save State improvements and measured performance results.
 
 <div align="center">
-
-### WOLFMAN TRAINING TOOLS — PLAYER GUIDE
-
-**19 illustrated pages | English | PDF**
-
-[![Download User Guide](https://img.shields.io/badge/Download-User_Guide_PDF-D4AF37?style=for-the-badge)](WOLFMAN_Training_Tools_User_Guide_V1.0.1.pdf)
-
-**Learn the tools. Master your training.**
-
+<p><strong>18 illustrated pages | English | PDF</strong></p>
+<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf"><img src="https://img.shields.io/badge/Download-V1.0.2_Visual_Guide-D4AF37?style=for-the-badge" alt="Download Visual Guide" /></a></p>
+<p><strong>Learn the tools. Master your training.</strong></p>
 </div>
 
-The guide was prepared during private beta testing. Some screenshots and version labels may differ from the final release.
+### Original Player Guide (V1.0.1)
+
+The original 19-page guide remains available for detailed explanations of the Frame Meter, Hitbox Viewer, analyzers, training libraries and basic installation workflow. Some shortcuts, screenshots, version labels and features differ from the current release. For current installation and upgrade instructions, refer to the documentation inside the V1.0.2 package.
+
+[Download the original player guide (PDF)](WOLFMAN_Training_Tools_User_Guide_V1.0.1.pdf)
 
 ---
-
-## Final Release Improvements
-
-V1.0.1 includes additional improvements following extensive testing and community feedback.
-
-- Improved overlay stability when switching between monitors.
-- Improved overlay visibility after Alt+Tab and focus changes.
-- Improved menu behavior when returning to the game.
-- Improved handling of game window mode changes.
-- Standard jump Landing display corrected to 1F, with or without directional inputs.
-- Total Jump Duration corrected to exclude the remaining landing animation.
-- Updated installer integrity verification.
-- Additional regression testing.
 
 ## Known Limitations
 
@@ -355,6 +372,9 @@ V1.0.1 includes additional improvements following extensive testing and communit
 - Some community library entries may require additional verification.
 - Save State snapshots are stored in memory and are not retained after closing the game.
 - Exclusive fullscreen may affect overlay visibility. Windowed or Borderless Windowed is recommended.
+- Some configurations may still experience overlay-related frame drops or black screens. The periodic 500 ms stuttering fix does not eliminate all possible rendering issues. F1 hides visuals for troubleshooting.
+- Mai Shinobi-Bachi and multi-hit moves such as Rock Hard Edge were reworked; please report any incorrect values.
+- Meaty Analyzer labels are timing indicators, not a certified maximum-advantage calculation.
 - Compatibility with future game versions is not guaranteed.
 
 ---
@@ -370,11 +390,8 @@ If you enjoy the project and would like to support its continued development, an
 **Donations are completely optional. All features are available for free.**
 
 <div align="center">
-
-[![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-D4AF37?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/wolfmantrainingtools)
-
-**Thank you for supporting the FGC.**
-
+<p><a href="https://ko-fi.com/wolfmantrainingtools"><img src="https://img.shields.io/badge/Support_on-Ko--fi-D4AF37?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support on Ko-fi" /></a></p>
+<p><strong>Thank you for supporting the FGC.</strong></p>
 </div>
 
 ## Feedback and Bug Reports
@@ -387,6 +404,7 @@ When reporting an issue, please include:
 - Training Tools version
 - Windows version
 - Game display mode
+- CPU, GPU and RAM for performance reports
 - Steps to reproduce the issue
 - Screenshots or video when possible
 
@@ -396,7 +414,7 @@ Your feedback helps improve the project and shape future development.
 
 ## Development Status
 
-**V1.0.1 — First Official Release**
+**V1.0.2 — Latest Official Release**
 
 Future improvements and additional features may be introduced in subsequent versions.
 
@@ -431,7 +449,7 @@ Full copyright notices and third-party attributions are included in the official
 
 Third-party components remain subject to their respective licenses.
 
-Special thanks to the fighting game community, KOF players and beta testers for their feedback, suggestions and support.
+Special thanks to [@dentei3](https://x.com/dentei3) and [@RPunK_cl](https://x.com/RPunK_cl) for their extensive testing and detailed feedback. Thanks to the fighting game community, KOF players and all beta testers for their feedback, suggestions and support.
 
 ## Disclaimer
 
@@ -450,20 +468,12 @@ The software is provided as is, without warranty.
 ---
 
 <div align="center">
-
-# 🐺 WOLFMAN TRAINING TOOLS
-
-### KEEP THE FIGHTING SPIRIT ALIVE
-
-**BUILT BY A COMPETITIVE PLAYER.**
-
-**FOR COMPETITIVE PLAYERS.**
-
-**Made in Morocco — For the worldwide FGC.**
-
-🇲🇦
-
-[![Follow on X](https://img.shields.io/badge/Follow-%40FGC__WOLFMAN-222222?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FGC_WOLFMAN)
-[![Ko-fi](https://img.shields.io/badge/Support_the_Project-D4AF37?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/wolfmantrainingtools)
-
+<h1>🐺 WOLFMAN TRAINING TOOLS</h1>
+<h3>KEEP THE FIGHTING SPIRIT ALIVE</h3>
+<p><strong>BUILT BY A COMPETITIVE PLAYER.</strong></p>
+<p><strong>FOR COMPETITIVE PLAYERS.</strong></p>
+<p><strong>Made in Morocco — For the worldwide FGC.</strong></p>
+<p>🇲🇦</p>
+<p><a href="https://x.com/FGC_WOLFMAN"><img src="https://img.shields.io/badge/Follow-%40FGC__WOLFMAN-222222?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow on X" /></a>
+<a href="https://ko-fi.com/wolfmantrainingtools"><img src="https://img.shields.io/badge/Support_the_Project-D4AF37?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Ko-fi" /></a></p>
 </div>
