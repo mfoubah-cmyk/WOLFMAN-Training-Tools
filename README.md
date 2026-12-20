@@ -5,17 +5,17 @@
 <h3>TRAINING. EVOLVED.</h3>
 <p><strong>Advanced Training Mod for THE KING OF FIGHTERS XV</strong></p>
 <p><em>Built by a competitive player, for competitive players.</em></p>
-<p><img src="https://img.shields.io/badge/Version-1.0.2-D4AF37?style=for-the-badge" alt="Version" />
+<p><img src="https://img.shields.io/badge/Version-1.0.3-D4AF37?style=for-the-badge" alt="Version" />
 <img src="https://img.shields.io/badge/KOF_XV-2.52-D4AF37?style=for-the-badge" alt="KOF XV" />
 <img src="https://img.shields.io/badge/Platform-Windows-222222?style=for-the-badge" alt="Platform" />
 <img src="https://img.shields.io/badge/Status-Official_Release-D4AF37?style=for-the-badge" alt="Status" />
 <img src="https://img.shields.io/badge/Price-FREE-success?style=for-the-badge" alt="Price" /></p>
 <hr />
 <p><strong>FREE COMMUNITY PROJECT | OFFLINE TRAINING ONLY</strong></p>
-<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2.zip"><img src="https://img.shields.io/badge/Download-V1.0.2-D4AF37?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download" /></a>
-<a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf"><img src="https://img.shields.io/badge/Read-V1.0.2_Visual_Guide-D4AF37?style=for-the-badge" alt="Visual Guide" /></a>
+<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.3/WOLFMAN_Training_Tools_V1.0.3.zip"><img src="https://img.shields.io/badge/Download-V1.0.3-D4AF37?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download" /></a>
+<a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/esports/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf"><img src="https://img.shields.io/badge/Read-V1.0.2_Visual_Guide-D4AF37?style=for-the-badge" alt="Visual Guide" /></a>
 <a href="https://ko-fi.com/wolfmantrainingtools"><img src="https://img.shields.io/badge/Support-Ko--fi-D4AF37?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support" /></a></p>
-<p><a href="#whats-new-in-v102">What's New</a> • <a href="#features">Features</a> • <a href="#gameplay-screenshots">Screenshots</a> • <a href="#download">Download</a> • <a href="#installation">Installation</a> • <a href="#official-user-guide">User Guide</a></p>
+<p><a href="#whats-new-in-v103">What's New</a> • <a href="#features">Features</a> • <a href="#gameplay-screenshots">Screenshots</a> • <a href="#download">Download</a> • <a href="#installation">Installation</a> • <a href="#official-user-guide">User Guide</a></p>
 </div>
 
 ## About the Project
@@ -35,6 +35,23 @@ Discover the main features of WOLFMAN Training Tools through real gameplay foota
 Follow the developer on X for gameplay showcases, announcements and future updates.
 
 [![Follow on X](https://img.shields.io/badge/Follow-%40FGC__WOLFMAN-222222?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FGC_WOLFMAN)
+
+## What's New in V1.0.3
+
+A focused Frame Meter accuracy update. All other features (Save State, Hitbox Viewer, Random Load, overlay, offline safety checks, installer) are unchanged from V1.0.2.
+
+### Frame Data Accuracy
+
+- Close normals no longer show a false 1F startup (e.g. Ryo close C, Yashiro close C / close D).
+- Throws that switch to their release animation on release now show startup, total frames and advantage (e.g. Luong C / D throws).
+- Throw knockdown advantage is now correct when the opponent wakes up straight into guard-ready (e.g. Luong throws, Yashiro D throw).
+- Knockdown advantage is now shown after the opponent techs from a launcher (e.g. Sylvie 2D > 214B / 214D).
+
+### Interface
+
+- The About page now shows the current version (V1.0.3).
+
+[Read the full V1.0.3 release notes](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/tag/v1.0.3)
 
 ## What's New in V1.0.2
 
@@ -77,7 +94,7 @@ Optimized offline Training detection by removing repeated full object-list scans
 
 The periodic spikes were eliminated in the developer's idle and active gameplay captures. A previously affected beta tester also reported smooth gameplay with the optimized build. These are measured results on tested configurations, not a guarantee of identical performance on every PC. The external overlay remains unchanged in this release.
 
-[Read the full V1.0.2 release notes](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/tag/v1.0.2) • [Download the illustrated V1.0.2 visual guide](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf)
+[Read the full V1.0.2 release notes](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/tag/v1.0.2) • [Download the illustrated V1.0.2 visual guide](https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/esports/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf)
 
 ---
 
@@ -253,7 +270,7 @@ Explore the advanced features of WOLFMAN Training Tools through real gameplay ca
 
 ## Download
 
-### WOLFMAN Training Tools V1.0.2
+### WOLFMAN Training Tools V1.0.3
 
 **Latest Official Release**
 
@@ -266,14 +283,14 @@ Explore the advanced features of WOLFMAN Training Tools through real gameplay ca
 - SHA-256 package integrity verification
 
 <div align="center">
-<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2.zip"><img src="https://img.shields.io/badge/DOWNLOAD-WOLFMAN_TRAINING_TOOLS_V1.0.2-D4AF37?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download WOLFMAN Training Tools" /></a></p>
-<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/tag/v1.0.2">Release Notes</a> • <a href="https://gamebanana.com/tools/25350">GameBanana</a> • <a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf">Visual Guide (PDF)</a></p>
+<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.3/WOLFMAN_Training_Tools_V1.0.3.zip"><img src="https://img.shields.io/badge/DOWNLOAD-WOLFMAN_TRAINING_TOOLS_V1.0.3-D4AF37?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download WOLFMAN Training Tools" /></a></p>
+<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/tag/v1.0.3">Release Notes</a> • <a href="https://gamebanana.com/tools/25350">GameBanana</a> • <a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/esports/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf">Visual Guide (PDF)</a></p>
 </div>
 
 **Official ZIP SHA-256:**
 
 ```text
-FFB1C4EE77CCACDD77A9832CDD413ACBA053384D685548FAE22337642E606209
+C03330E2FA7B3CAB3AFD1A579DFFF46FFDA851841479005EBF9571C3D2771D73
 ```
 
 > Download the official ZIP from the release assets. Do not download the automatically generated Source code archives as a substitute for the installer package.
@@ -312,7 +329,7 @@ Existing files replaced by the installer are backed up.
 
 No Visual Studio, CMake or programming knowledge is required.
 
-Read the installation instructions included in the V1.0.2 package before installing or upgrading. Keep your backups.
+Read the installation instructions included in the V1.0.3 package before installing or upgrading. Keep your backups.
 
 ### Uninstallation
 
@@ -352,13 +369,13 @@ The new 18-page guide covers the cumulative corrections, Random Load and Blind T
 
 <div align="center">
 <p><strong>18 illustrated pages | English | PDF</strong></p>
-<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/v1.0.2/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf"><img src="https://img.shields.io/badge/Download-V1.0.2_Visual_Guide-D4AF37?style=for-the-badge" alt="Download Visual Guide" /></a></p>
+<p><a href="https://github.com/mfoubah-cmyk/WOLFMAN-Training-Tools/releases/download/esports/WOLFMAN_Training_Tools_V1.0.2_Official_Release_Visual_Guide_EN.pdf"><img src="https://img.shields.io/badge/Download-V1.0.2_Visual_Guide-D4AF37?style=for-the-badge" alt="Download Visual Guide" /></a></p>
 <p><strong>Learn the tools. Master your training.</strong></p>
 </div>
 
 ### Original Player Guide (V1.0.1)
 
-The original 19-page guide remains available for detailed explanations of the Frame Meter, Hitbox Viewer, analyzers, training libraries and basic installation workflow. Some shortcuts, screenshots, version labels and features differ from the current release. For current installation and upgrade instructions, refer to the documentation inside the V1.0.2 package.
+The original 19-page guide remains available for detailed explanations of the Frame Meter, Hitbox Viewer, analyzers, training libraries and basic installation workflow. Some shortcuts, screenshots, version labels and features differ from the current release. For current installation and upgrade instructions, refer to the documentation inside the V1.0.3 package.
 
 [Download the original player guide (PDF)](WOLFMAN_Training_Tools_User_Guide_V1.0.1.pdf)
 
@@ -414,7 +431,7 @@ Your feedback helps improve the project and shape future development.
 
 ## Development Status
 
-**V1.0.2 — Latest Official Release**
+**V1.0.3 — Latest Official Release**
 
 Future improvements and additional features may be introduced in subsequent versions.
 
