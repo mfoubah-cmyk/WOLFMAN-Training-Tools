@@ -28,6 +28,15 @@ The goal is simple: help players understand the game, improve their execution, o
 
 **Train smarter. Understand every frame. Improve your game.**
 
+## Official Video Tutorial
+
+Watch the official V1.0.3 Christmas Special: a complete feature showcase and tutorial in real gameplay (9:45).
+
+<div align="center">
+<p><a href="https://www.youtube.com/watch?v=47qDszZj9Jg"><img src="https://img.youtube.com/vi/47qDszZj9Jg/maxres1.jpg" alt="Watch the official WOLFMAN Training Tools V1.0.3 video tutorial on YouTube" width="80%" /></a></p>
+<p><a href="https://www.youtube.com/watch?v=47qDszZj9Jg"><img src="https://img.shields.io/badge/Watch-Official_Video_Tutorial-D4AF37?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Watch the official video tutorial" /></a></p>
+</div>
+
 ## Official Gameplay Showcase
 
 Discover the main features of WOLFMAN Training Tools through real gameplay footage.
